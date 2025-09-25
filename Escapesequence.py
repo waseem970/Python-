@@ -13,7 +13,7 @@
 
 # a= input('enter a name')
 # print(a + 'good afternoon')
-# print(f' good afternoon {a}')
+# print(f' good afternoon {a}') using f string
 
 
 # letter ='''Dear <|NAME|>, \n You are selected! \n Date: <|DATE|>'''
