@@ -5,7 +5,7 @@
 '''
 
 
-computer = -1
-you= input("Enter your choice: ")
-youDict= {"snake":1,"water":-1,"gun":0}, 
-younum= youDict[you]
+# computer = -1
+# you= input("Enter your choice: ")
+# youDict= {"snake":1,"water":-1,"gun":0}, 
+# younum= youDict[you]
